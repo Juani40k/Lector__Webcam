@@ -1,0 +1,48 @@
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\obj\Debug\Lector_webcam.csproj.AssemblyReference.cache
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\obj\Debug\Lector_webcam.Form1.resources
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\obj\Debug\Lector_webcam.Properties.Resources.resources
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\obj\Debug\Lector_webcam.csproj.GenerateResource.cache
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\obj\Debug\Lector_webcam.csproj.CoreCompileInputs.cache
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\Lector_webcam.exe.config
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\Lector_webcam.exe
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\Lector_webcam.pdb
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\obj\Debug\Lector_webcam.exe
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\obj\Debug\Lector_webcam.pdb
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\obj\Debug\Lector_webcam.exe.config
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\AForge.dll
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\AForge.Imaging.dll
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\AForge.Math.dll
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\AForge.Video.DirectShow.dll
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\AForge.Video.dll
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\AForge.xml
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\AForge.Imaging.xml
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\AForge.Math.xml
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\AForge.Video.xml
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\AForge.Video.DirectShow.xml
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\obj\Debug\Lector_w.385BC0A7.Up2Date
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\PRUEBA AForge\Introduccion AForge\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\Lector_webcam.exe.config
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\PRUEBA AForge\Introduccion AForge\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\Lector_webcam.exe
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\PRUEBA AForge\Introduccion AForge\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\Lector_webcam.pdb
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\PRUEBA AForge\Introduccion AForge\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\AForge.dll
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\PRUEBA AForge\Introduccion AForge\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\AForge.Imaging.dll
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\PRUEBA AForge\Introduccion AForge\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\AForge.Math.dll
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\PRUEBA AForge\Introduccion AForge\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\AForge.Video.DirectShow.dll
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\PRUEBA AForge\Introduccion AForge\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\AForge.Video.dll
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\PRUEBA AForge\Introduccion AForge\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\AForge.xml
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\PRUEBA AForge\Introduccion AForge\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\AForge.Imaging.xml
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\PRUEBA AForge\Introduccion AForge\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\AForge.Math.xml
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\PRUEBA AForge\Introduccion AForge\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\AForge.Video.xml
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\PRUEBA AForge\Introduccion AForge\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\AForge.Video.DirectShow.xml
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\PRUEBA AForge\Introduccion AForge\lector con camara web\Lector_webcam\Lector_webcam\obj\Debug\Lector_webcam.csproj.AssemblyReference.cache
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\PRUEBA AForge\Introduccion AForge\lector con camara web\Lector_webcam\Lector_webcam\obj\Debug\Lector_webcam.exe.config
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\PRUEBA AForge\Introduccion AForge\lector con camara web\Lector_webcam\Lector_webcam\obj\Debug\Lector_webcam.Form1.resources
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\PRUEBA AForge\Introduccion AForge\lector con camara web\Lector_webcam\Lector_webcam\obj\Debug\Lector_webcam.Properties.Resources.resources
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\PRUEBA AForge\Introduccion AForge\lector con camara web\Lector_webcam\Lector_webcam\obj\Debug\Lector_webcam.csproj.GenerateResource.cache
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\PRUEBA AForge\Introduccion AForge\lector con camara web\Lector_webcam\Lector_webcam\obj\Debug\Lector_webcam.csproj.CoreCompileInputs.cache
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\PRUEBA AForge\Introduccion AForge\lector con camara web\Lector_webcam\Lector_webcam\obj\Debug\Lector_w.385BC0A7.Up2Date
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\PRUEBA AForge\Introduccion AForge\lector con camara web\Lector_webcam\Lector_webcam\obj\Debug\Lector_webcam.exe
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\PRUEBA AForge\Introduccion AForge\lector con camara web\Lector_webcam\Lector_webcam\obj\Debug\Lector_webcam.pdb
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\zxing.dll
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\zxing.presentation.dll
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\zxing.xml
+C:\Users\Ignacio\OneDrive\Desktop\PROYECTOS\C#\lector con camara web\Lector_webcam\Lector_webcam\bin\Debug\zxing.presentation.xml

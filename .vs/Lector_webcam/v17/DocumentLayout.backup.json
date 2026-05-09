@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ignacio\\OneDrive\\Desktop\\PROYECTOS\\C#\\lector con camara web\\Lector_webcam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{946A6984-52FB-4CA0-9002-97C0E9D2EE0F}|Lector_webcam\\Lector_webcam.csproj|c:\\users\\ignacio\\onedrive\\desktop\\proyectos\\c#\\lector con camara web\\lector_webcam\\lector_webcam\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{946A6984-52FB-4CA0-9002-97C0E9D2EE0F}|Lector_webcam\\Lector_webcam.csproj|solutionrelative:lector_webcam\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{946A6984-52FB-4CA0-9002-97C0E9D2EE0F}|Lector_webcam\\Lector_webcam.csproj|C:\\Users\\Ignacio\\OneDrive\\Desktop\\PROYECTOS\\C#\\lector con camara web\\Lector_webcam\\lector_webcam\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{946A6984-52FB-4CA0-9002-97C0E9D2EE0F}|Lector_webcam\\Lector_webcam.csproj|solutionrelative:lector_webcam\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{946A6984-52FB-4CA0-9002-97C0E9D2EE0F}|Lector_webcam\\Lector_webcam.csproj|C:\\Users\\Ignacio\\OneDrive\\Desktop\\PROYECTOS\\C#\\lector con camara web\\Lector_webcam\\lector_webcam\\nodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{946A6984-52FB-4CA0-9002-97C0E9D2EE0F}|Lector_webcam\\Lector_webcam.csproj|solutionrelative:lector_webcam\\nodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{946A6984-52FB-4CA0-9002-97C0E9D2EE0F}|Lector_webcam\\Lector_webcam.csproj|C:\\Users\\Ignacio\\OneDrive\\Desktop\\PROYECTOS\\C#\\lector con camara web\\Lector_webcam\\lector_webcam\\listaenlazada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{946A6984-52FB-4CA0-9002-97C0E9D2EE0F}|Lector_webcam\\Lector_webcam.csproj|solutionrelative:lector_webcam\\listaenlazada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Ignacio\\OneDrive\\Desktop\\PROYECTOS\\C#\\lector con camara web\\Lector_webcam\\Lector_webcam\\Form1.cs",
+              "RelativeDocumentMoniker": "Lector_webcam\\Form1.cs",
+              "ToolTip": "C:\\Users\\Ignacio\\OneDrive\\Desktop\\PROYECTOS\\C#\\lector con camara web\\Lector_webcam\\Lector_webcam\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Lector_webcam\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T11:56:56.315Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Ignacio\\OneDrive\\Desktop\\PROYECTOS\\C#\\lector con camara web\\Lector_webcam\\Lector_webcam\\Form1.cs",
+              "RelativeDocumentMoniker": "Lector_webcam\\Form1.cs",
+              "ToolTip": "C:\\Users\\Ignacio\\OneDrive\\Desktop\\PROYECTOS\\C#\\lector con camara web\\Lector_webcam\\Lector_webcam\\Form1.cs",
+              "RelativeToolTip": "Lector_webcam\\Form1.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAD4v1UBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T16:14:35.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ListaEnlazada.cs",
+              "DocumentMoniker": "C:\\Users\\Ignacio\\OneDrive\\Desktop\\PROYECTOS\\C#\\lector con camara web\\Lector_webcam\\Lector_webcam\\ListaEnlazada.cs",
+              "RelativeDocumentMoniker": "Lector_webcam\\ListaEnlazada.cs",
+              "ToolTip": "C:\\Users\\Ignacio\\OneDrive\\Desktop\\PROYECTOS\\C#\\lector con camara web\\Lector_webcam\\Lector_webcam\\ListaEnlazada.cs",
+              "RelativeToolTip": "Lector_webcam\\ListaEnlazada.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T12:37:04.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Nodo.cs",
+              "DocumentMoniker": "C:\\Users\\Ignacio\\OneDrive\\Desktop\\PROYECTOS\\C#\\lector con camara web\\Lector_webcam\\Lector_webcam\\Nodo.cs",
+              "RelativeDocumentMoniker": "Lector_webcam\\Nodo.cs",
+              "ToolTip": "C:\\Users\\Ignacio\\OneDrive\\Desktop\\PROYECTOS\\C#\\lector con camara web\\Lector_webcam\\Lector_webcam\\Nodo.cs",
+              "RelativeToolTip": "Lector_webcam\\Nodo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T12:34:52.123Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
